@@ -2,14 +2,14 @@
 
 ## Overview
 
-This repository contains the hardware design, simulation, and manufacturing files for a closed-loop, single-axis solar tracking system[cite: 1]. The controller dynamically adjusts the panel's angular position to maximize efficiency using a control loop built entirely from analog components[cite: 1].
+This repository contains the hardware design, simulation, and manufacturing files for a closed-loop, single-axis solar tracking system. The controller dynamically adjusts the panel's angular position to maximize efficiency using a control loop built entirely from analog components.
 
 ## Core Specifications
 
-* **Power Rating:** 15W maximum[cite: 1].
-* **Operating Voltage:** 5V - 12V[cite: 1].
-* **Tracking Latency:** < 1 second[cite: 1].
-* **Axis:** Single-axis rotation via a single DC motor[cite: 1].
+* **Power Rating:** 15W maximum.
+* **Operating Voltage:** 5V - 12V.
+* **Tracking Latency:** < 1 second.
+* **Axis:** Single-axis rotation via a single DC motor.
 
 ## Mathematical Model
 
@@ -29,6 +29,6 @@ Resistor and capacitor values within the Op-Amp stages set the gains to achieve 
 
 ## Getting Started
 
-1. Clone this repository via `git clone [https://github.com/YourUsername/Analog-Solar-Tracker.git](https://github.com/YourUsername/Analog-Solar-Tracker.git)`.
+1. Clone this repository via `git clone https://github.com/isula2004/Analog-Solar-Tracker.git`.
 2. Simulate the `.asc` files in LTspice.
 3. Review the PCB routing in Altium Designer.
